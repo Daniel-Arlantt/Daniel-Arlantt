@@ -3,16 +3,20 @@
  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExODFhM3JndXc5NjkxcDlzZmJtaXNncWxuZTVvNDlta2J4aHh4ZHpxbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/utfeiHQ7CcpyRtXla6/giphy.webp" width="50px"/> &nbsp;***Sobre mi***
 <img src="https://sustainability.terrahq.com/wp-content/uploads/2022/11/HOF_DontChoose_iconanimWHITE.gif" width="230px" align="right"/>
 
-Soy un estudiante de Ing. Mecatrónica
-
-- 🌱  Actualmente estoy aprendiendo ...
-  - Inglés
-  - Supabase
-  - React
-
--Fuera de la tecnología, 🎮 me encanta jugar videojuegos, 💤 no dormir, 🎵 escuchar música, y 🌴 pasar el tiempo con mis amigos y familiares.
-- 📫 Contáctame en: <a href="daniel.arlantt@gmail.com">daniel@arlantt.com</a>
-- 👨‍💻 Portafolio: <a href="https://arlantt.com/">arlantt.com</a>
+**Desarrollador web · Estudiante de Ingeniería Mecatrónica (UNAL) · Colombia**
+- **Frontend:** HTML · CSS · JavaScript · TypeScript · React · Next.js · Astro · Tailwind CSS
+- **Backend:** Node.js · PostgreSQL · Supabase · REST APIs
+- **Infra:** Linux (Ubuntu Server, Fedora) · Docker · Git · Hostinger · Vercel
+- **Automatización:** n8n · APIs de IA · Hermes
+**Proyectos**
+- 🎵 Spotify Clone — [ver demo](https://spotify-clone-ecru-nine.vercel.app/)
+- 🎬 api-peliculas — API REST de películas con JavaScript
+- ✅ TheBoard-ToDo — tablero de tareas en JavaScript
+- 🌐 Portafolio: [arlantt.com](https://arlantt.com)
+**Contacto**
+- Web: https://arlantt.com
+- LinkedIn: https://www.linkedin.com/in/daniel-arlantt/
+- Correo: daniel.arlantt@gmail.com
 
 ## Habilidades
 
