@@ -7,12 +7,15 @@
 - **Frontend:** HTML · CSS · JavaScript · TypeScript · React · Next.js · Astro · Tailwind CSS
 - **Backend:** Node.js · PostgreSQL · Supabase · REST APIs
 - **Infra:** Linux (Ubuntu Server, Fedora) · Docker · Git · Hostinger · Vercel
+- 
 - **Automatización:** n8n · APIs de IA · Hermes
-**Proyectos**
-- 🎵 Spotify Clone — [ver demo](https://spotify-clone-ecru-nine.vercel.app/)
-- 🎬 api-peliculas — API REST de películas con JavaScript
-- ✅ TheBoard-ToDo — tablero de tareas en JavaScript
-- 🌐 Portafolio: [arlantt.com](https://arlantt.com)
+**En construcción 🚧**
+- 🌐 [arlantt.com](https://arlantt.com) — portafolio personal (en obra)
+- 🛠️ Verax Space — sitios web para negocios (Astro · Tailwind)
+- 🤖 Automatizaciones con n8n e IA
+
+Demos y repos públicos, próximamente.
+
 **Contacto**
 - Web: https://arlantt.com
 - LinkedIn: https://www.linkedin.com/in/daniel-arlantt/
