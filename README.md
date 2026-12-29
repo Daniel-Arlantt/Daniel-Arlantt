@@ -15,7 +15,7 @@
 
 Desarrollador web y estudiante de **Ingeniería Mecatrónica** (Universidad Nacional de Colombia).
 Construyo interfaces con **React, Next.js, Astro y Tailwind**, trabajo backends con **Node.js y PostgreSQL** y automatizo procesos con **n8n e IA**.
-Fundé **Verax Space** (desarrollo web para negocios) y **Verax Tech** (soporte técnico).
+Fundé **Verax Space** (desarrollo web para negocios) y co-fundé**Verax Tech** (soporte técnico).
 
 ## 🚧 En construcción
 
