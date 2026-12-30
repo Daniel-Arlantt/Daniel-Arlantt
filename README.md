@@ -75,5 +75,3 @@ Fundé **Verax Space** (desarrollo web para negocios) y co-fundé **Verax Tech**
 - 🌐 Web: [arlantt.com](https://arlantt.com)
 - 💼 LinkedIn: [in/daniel-arlantt](https://www.linkedin.com/in/daniel-arlantt/)
 - 📧 Correo: [daniel.arlantt@gmail.com](mailto:daniel.arlantt@gmail.com)
-
-<p align="center"><i>Gracias por pasar ✌️</i></p>
